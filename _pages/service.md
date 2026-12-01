@@ -29,12 +29,14 @@ Each venue lists the roles I served in and the corresponding editions.
   - Artifact Evaluation Committee — [2027](https://sp2027.ieee-security.org/cfartifacts.html)
 - **ACM Conference on Computer and Communications Security (CCS)**
   - Sub-Reviewer — 2026, 2027
+- **IEEE European Symposium on Security and Privacy (EuroS&P)**
+  - Technical Program Committee — [2027](https://eurosp2027.ieee-security.org/committee-program.html)
 - **IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)**
   - Technical Program Committee — [2027](https://satml.org/organization/)
 - **IEEE International Conference on Software Testing, Verification and Validation (ICST)**
   - Technical Program Committee, SAFE-ML Track — 2026 (19th edition)
 - **ACM/SIGAPP Symposium on Applied Computing (SAC)**
-  - Technical Program Committee, Safe, Secure and Robust AI Track — 2025 (41st edition)
+  - Technical Program Committee, Safe, Secure and Robust AI Track — 2025, 2026 
 
 ---
 
