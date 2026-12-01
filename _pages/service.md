@@ -11,7 +11,7 @@ nav_order: 3
 
 - **[Noteworthy Reviewer Recognition](https://secartifacts.github.io/usenixsec2026/awards#-noteworthy-reviewer-recognition)** — Artifact Evaluation Committee, 35th USENIX Security Symposium (2026)
 
-- **[Distinguished PC Member Award](https://secartifacts.github.io/usenixsec2026/awards#-noteworthy-reviewer-recognition)** — Program Committee of [19th ACM Workshop on Artificial Intelligence and Security (AiSeC)](https://aisec.cc/) (co-located with ACM CCS '26).
+- **[Distinguished PC Member Award](https://aisec.cc/)** — Program Committee of 19th ACM Workshop on Artificial Intelligence and Security (AiSeC) (co-located with ACM CCS '26).
 
 ---
 
@@ -41,7 +41,7 @@ Each venue lists the roles I served in and the corresponding editions.
 ## Workshops
 
 - **[ACM Workshop on Artificial Intelligence and Security (AISec)](https://aisec.cc/)**
-  - Technical Program Committee — 2026
+  - Technical Program Committee — 2026 _[Distinguished PC Member Award]_
 - **International Workshop on Blockchain for Decentralized Trust and Digital Identity (B4TI)**, co-located with BCCA
   - Technical Program Committee — 2025 (1st edition, Dubrovnik, Croatia)
 
