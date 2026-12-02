@@ -11,7 +11,7 @@ nav_order: 3
 
 - **[Noteworthy Reviewer Recognition](https://secartifacts.github.io/usenixsec2026/awards#-noteworthy-reviewer-recognition)** — Artifact Evaluation Committee, 35th USENIX Security Symposium (2026)
 
-- **[Distinguished PC Member Award](https://aisec.cc/)** — Program Committee of 19th ACM Workshop on Artificial Intelligence and Security (AiSeC) (co-located with ACM CCS '26).
+- **[Distinguished PC Member Award](https://aisec.cc/)** — Program Committee of 19th ACM Workshop on Artificial Intelligence and Security (AISeC) (co-located with ACM CCS '26).
 
 ---
 

@@ -10,16 +10,15 @@ nav_order: 2
 
 <!-- ══════════════════════════════ RESEARCH INTERESTS ══════════════════════════════ -->
 <p class="cv-lead">
-  I'm a PhD researcher in Computer Engineering, originally from a small town called Caggiano in southern Italy.
-  I studied at the <a href="https://www.unisa.it/">University of Salerno</a>, where I completed both my Bachelor's and
-  Master's degrees, and I'm now continuing there as a PhD student.
+  I am a Computer Engineering researcher, originally from Caggiano, a small town in southern Italy.
+  I completed my Bachelor's and Master's degrees at the <a href="https://www.unisa.it/">University of Salerno</a>,
+  where I also carried out my PhD research (thesis submitted).
 </p>
 <p class="cv-lead">
   From March 1 to August 31, 2026, I was a visiting researcher at the
   <a href="https://www.mpi-sp.org/">Max Planck Institute for Security and Privacy (MPI-SP)</a> in Bochum, Germany.
-  My work sits at the intersection of machine learning and security, with a focus on federated learning.
-  I'm particularly interested in gradient inversion attacks (basically, how models can unintentionally leak private data)
-  and how to detect and defend against these risks.
+  My work focuses on machine learning security and privacy, particularly in federated learning.
+  I study gradient inversion attacks, where model updates can leak private training data, and develop methods to detect and defend against these risks.
 </p>
 
 <hr class="mt-3 mb-4">
@@ -28,11 +27,11 @@ nav_order: 2
 <h4 class="cv-heading">Education</h4>
 
 <div class="row cv-entry">
-  <div class="col-sm-3 cv-year">2023 – present</div>
+  <div class="col-sm-3 cv-year">2023 – 2026</div>
   <div class="col-sm-9">
-    <strong>Ph.D. in Computer Engineering</strong><br>
+    <strong>Ph.D. in Computer Engineering (defense to be scheduled)</strong><br>
     University of Salerno, Fisciano, Italy<br>
-    <span class="cv-detail">Privacy-preserving federated learning</span><br>
+    <span class="cv-detail">Ph.D. thesis submitted: "Assessing and Exploiting Privacy Leakage in Federated Learning".</span><br>
     <span class="cv-detail">Supervisors: Prof. Pasquale Foggia, Prof. Vincenzo Carletti</span>
   </div>
 </div>
